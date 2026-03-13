@@ -1,0 +1,9 @@
+[package]
+org = "chamod_perera"
+name = "ai_agent"
+version = "0.1.0"
+distribution = "2201.13.1"
+title = "ai_agent"
+
+[build-options]
+sticky = true
